@@ -1,0 +1,16 @@
+rank,accession,organism,family,bit_score,e_value,query_cover,identity_pct,B_identical,C_identical,A_identical,observation,annotation_and_confidence
+1,P01308.1,Homo sapiens,Insulin,223,2e-76,100%,100.00,30/30,31/31,21/21,Query itself; gorilla entry is merged into this record,Self-hit (positive control)
+2,Q8HXV2.1,Pongo pygmaeus,Insulin,222,8e-76,100%,99.09,30/30,31/31,21/21,"1 difference, in the signal peptide","Ortholog, high"
+3,P30410.1,Pan troglodytes,Insulin,221,1e-75,100%,98.18,30/30,31/31,21/21,"2 differences, both in the signal peptide","Ortholog, high"
+4,P30406.1,Macaca fascicularis,Insulin,219,1e-74,100%,98.18,30/30,30/31,21/21,B and A chains identical,"Ortholog, high"
+5,P30407.1,Chlorocebus aethiops,Insulin,218,4e-74,100%,97.27,30/30,30/31,21/21,B and A chains identical,"Ortholog, high"
+6,P01323.1,Rattus norvegicus,Insulin,172,3e-56,100%,82.73,27/30,22/31,20/21,Rat Ins2 (one of two rat insulin genes),"Ortholog with lineage duplication, high"
+10,P01321.1,Canis lupus familiaris,Insulin,170,3e-55,100%,88.18,29/30,23/31,21/21,A chain identical; most changes outside the A and B chains,"Ortholog, high"
+11,P01326.1,Mus musculus,Insulin,169,5e-55,100%,81.82,27/30,22/31,20/21,Mouse Ins2,"Ortholog with lineage duplication, high"
+16,P01325.1,Mus musculus,Insulin,154,5e-49,100%,78.18,27/30,19/31,20/21,Mouse Ins1,"Ortholog with lineage duplication, high"
+19,P01315.2,Sus scrofa,Insulin,131,6e-40,100%,85.45,29/30,20/31,21/21,"A chain identical, one B chain difference","Ortholog, high"
+20,P67970.1,Gallus gallus,Insulin,129,3e-39,100%,63.64,26/30,7/31,18/21,B and A chains far better conserved than C peptide,"Ortholog, high"
+29,F8WCM5.1,Homo sapiens,Insulin isoform 2,112,2e-31,56%,100.00,30/30,6/31,not aligned,Matches only the first 62 residues (INS-IGF2 readthrough),"Alternative product of the INS locus, not an ortholog"
+50,O73727.1,Danio rerio,Insulin,79.7,1e-19,75%,48.89,22/30,5/31,14/21,Signal peptide not aligned; C peptide very divergent,"Probable ortholog, supported by six cysteines"
+83,P33712.2,Canis lupus familiaris,IGF-I,51.6,3e-08,90%,36.36,14/30,3/31,11/21,Low identity with gaps; six cysteines kept,"Paralog (IGF-I), not insulin"
+91,P01344.1,Homo sapiens,IGF-II,49.7,2e-07,94%,33.98,12/30,2/31,12/21,Low identity with gaps; six cysteines kept,"Paralog (IGF-II), not insulin"
